@@ -318,7 +318,7 @@ CLI Evidence Logs:
 ## 15. Submission Links & Local URLs
 
 - **GitHub Fork:** https://github.com/Tanishkaaa09/SSED-ESE-Set-A
-- **Pull Request:** https://github.com/atindeRR/SSED-ESE-Set-A/pulls *(see final PR link in submission report)*
+- **Pull Request:** https://github.com/atindeRR/SSED-ESE-Set-A/pull/86
 - **Docker Hub Backend:** https://hub.docker.com/r/tanishkatyagii/bookstore-backend
 - **Docker Hub Frontend:** https://hub.docker.com/r/tanishkatyagii/bookstore-frontend
 - **Local Access URLs (when port-forwarded):**
